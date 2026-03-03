@@ -1,0 +1,103 @@
+{
+	"_id": "66e2b77b7358b1898efc1126",
+	"team": 1719,
+	"tier": 2,
+	"seasons": {
+		"2025": {
+			"currentEvent": "",
+			"event": false,
+			"cacheLength": "0.25",
+			"dues": "",
+			"acceptingRegistration": true,
+			"requireDuesPayment": false
+		}
+	},
+	"year": 2025,
+	"status": "Active",
+	"email": "tnorthcott@parkschool.net",
+	"name": "Tara Northcott",
+	"finance_transaction_categories": [
+		{
+			"name": "Administration",
+			"visible": true,
+			"_id": "6553b62805189c245df8a074"
+		},
+		{
+			"name": "Donations",
+			"visible": true,
+			"_id": "6553a8c95dee8624d87e280a"
+		}
+	],
+	"subteams": [
+		{
+			"name": "Code",
+			"_id": "657f52b3b0d5b536363eb6d8"
+		},
+		{
+			"name": "Communications",
+			"_id": "657f52bac41f72264b209ea2"
+		},
+		{
+			"name": "Design",
+			"_id": "657f52b59fb962e912a331a5"
+		},
+		{
+			"name": "Electronics",
+			"_id": "657f52b2aef23e5c14d8b847"
+		},
+		{
+			"name": "Field",
+			"_id": "657f52b8574cf35c8513aea3"
+		},
+		{
+			"name": "Mechanical",
+			"_id": "6574e08e6fce66b38bfca707"
+		},
+		{
+			"name": "Strategy",
+			"_id": "657f52be6c14c7c74934317c"
+		}
+	],
+	"positions": [
+		{
+			"name": "Assistant Coach",
+			"_id": "6574e68b9f52755458463b92"
+		},
+		{
+			"name": "Captain",
+			"_id": "6574e67edf96434056a20ede"
+		},
+		{
+			"name": "Drive Coach",
+			"_id": "6574e687fd8fa8992a691fe0"
+		},
+		{
+			"name": "Driver",
+			"_id": "6574e68485c19a4ecfe60826"
+		},
+		{
+			"name": "Financial Manager",
+			"_id": "6574e69ab990006fd60c8cb3"
+		},
+		{
+			"name": "Head Coach",
+			"_id": "6574e688e0d4d33e0fa262b1"
+		},
+		{
+			"name": "Head Moderator",
+			"_id": "6574e6968279dd70cc0abec9"
+		},
+		{
+			"name": "Safety Captain",
+			"_id": "6574e682bfde42128d8af681"
+		},
+		{
+			"name": "Team Lead",
+			"_id": "6574e67bbb940f85dfc5db39"
+		}
+	],
+	"integrations": {
+		"slack": false,
+		"ical": true
+	}
+}
